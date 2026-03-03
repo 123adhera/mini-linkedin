@@ -1,0 +1,83 @@
+.comment-container {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 10px;
+
+    .user-profile {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: #ccc;
+    }
+
+    .comment-box {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+        border-radius: 18px;
+        border: 1px solid rgba(140, 140, 140, 0.2);
+
+        textarea {
+            border: none;
+            outline: none;
+            resize: none;
+            font-size: 14px;
+            color: #333;
+            background-color: transparent;
+        }
+
+        button {
+            padding: 0;
+            border: none;
+            background-color: transparent;
+            cursor: pointer;
+        }
+
+        .media-preview {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            width: fit-content;
+
+            img {
+                width: 98px !important;
+            }
+
+            span {
+                width: fit-content;
+                cursor: pointer;
+            }
+
+        }
+
+        .action-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+
+            .cmt-btn {
+                background-color: #0a66c2;
+                color: white;
+                padding: 8px 12px;
+                border-radius: 40px;
+                cursor: pointer;
+                height: 32px;
+                font-weight: 600;
+                font-size: 14px;
+                margin-left: auto;
+
+            }
+
+            .modal-actions {
+                margin-right: auto;
+            }
+        }
+
+
+    }
+}
